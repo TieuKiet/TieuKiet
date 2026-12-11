@@ -20,18 +20,7 @@
 - [Project name](https://github.com/TieuKiet/repo-name): one-line description (tech used)
 -->
 
-## GitHub stats
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=TieuKiet&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true">
-    <img alt="TieuKiet's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TieuKiet&show_icons=true&theme=default&include_all_commits=true&hide_border=true" height="165">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=TieuKiet&layout=compact&theme=tokyonight&hide=c,html,css&hide_border=true">
-    <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TieuKiet&layout=compact&theme=default&hide=c,html,css&hide_border=true" height="165">
-  </picture>
-</p>
 
 ## Contact
 
